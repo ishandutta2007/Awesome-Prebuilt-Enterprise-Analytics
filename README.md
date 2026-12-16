@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics?style=for-the-badge&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics?style=for-the-badge&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics?style=for-the-badge&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Prebuilt-Enterprise-Analytics?style=for-the-badge&color=red" alt="Issues" /></a>
@@ -54,9 +54,9 @@ The **Enterprise Analytics & BI market** is estimated at **$30–35 billion USD 
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending) — badges link to stargazers page*
+*Sorted by GitHub_Stars (descending) — badges link to stargazers page*
 
-| Project | ⭐ Stars | Description | License | Best For |
+| Project | ⭐ GitHub_Stars | Description | License | Best For |
 |---------|---------|-------------|---------|----------|
 | **[Apache Superset](https://github.com/apache/superset)** [![Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | **75,921** | Most feature-complete open-source BI platform. 40+ viz types, semantic layer, embedded SDK with guest-token auth & per-dashboard RLS, 40+ DB connectors via SQLAlchemy. Admin/Alpha/Gamma/Public roles, LDAP/OIDC/SAML. Docker Compose & Helm for HA. | Apache 2.0 | Teams wanting the deepest open-source BI feature set with embedded analytics and enterprise auth |
 | **[Metabase](https://github.com/metabase/metabase)** [![Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) | **50,938** | Friendliest open-source BI with AI on all plans (Ask Metabot, MCP server, drilldowns). 100,000+ companies. Open-source: signed URL embedding. White-label & per-viewer in paid Pro/Enterprise. Multi-tenant data segregation, SSO (SAML, LDAP, JWT, Google). | AGPL 3.0 | Teams prioritizing ease-of-use for non-technical users with simple embedding needs |
@@ -65,7 +65,7 @@ The **Enterprise Analytics & BI market** is estimated at **$30–35 billion USD 
 
 ### 🛠 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description | License | Best For |
+| Project | ⭐ GitHub_Stars | Description | License | Best For |
 |---------|---------|-------------|---------|----------|
 | **[Apache ECharts](https://github.com/apache/echarts)** [![Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers) | **58,000+** | Powerful charting & visualization library (not a full BI platform). 20+ chart types, WebGL/Canvas rendering, rich interactions. Embed in custom apps. | Apache 2.0 | Developers building custom analytics dashboards needing advanced visualizations |
 | **[Grafana](https://github.com/grafana/grafana)** [![Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | **60,000+** | Observability & analytics platform. Dashboarding, alerting, 100+ data sources (Prometheus, Loki, SQL, CloudWatch). Strong for time-series & infrastructure metrics. | AGPL 3.0 | Teams needing unified observability + business metrics dashboards |
